@@ -1,0 +1,17 @@
+{
+  "slug": "landscaping-services-landing-page-greenscape",
+  "name": "Landscaping Services Landing Page - GreenScape",
+  "preview_url": "https://jiro.build/preview/template/agency/landscaping-services-landing-page-greenscape",
+  "reference_image": "jiro-reference/template.jpg",
+  "reference_thumbnail": "jiro-reference/template-thumb.webp",
+  "reference_note": "template.jpg = the untouched template files rendered locally (Vite build of the 11 raw files, reveals set to once:true so the full-page capture shows every section); template-thumb.webp = Jiro's official thumbnail.",
+  "candidates_viewed": [
+    "jiro-reference/candidates/landscaping-services-landing-page-greenscape.webp",
+    "jiro-reference/candidates/roofing-and-home-renovation-landing-page-ziroroof.webp",
+    "jiro-reference/candidates/moving-and-relocation-expert-personal-website-moreno.webp",
+    "jiro-reference/candidates/fencing-company-website-postline.webp",
+    "jiro-reference/candidates/house-cleaning-landing-page-claritas.webp",
+    "jiro-reference/candidates/driveway-paving-company-website-kerbwell.webp"
+  ],
+  "supplementary": []
+}
