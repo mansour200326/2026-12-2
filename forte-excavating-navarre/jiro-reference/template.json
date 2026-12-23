@@ -1,0 +1,16 @@
+{
+  "slug": "fencing-company-website-postline",
+  "name": "Fencing Company Website - Postline",
+  "preview_url": "https://jiro.build/preview/template/local-services/fencing-company-website-postline",
+  "reference_image": "jiro-reference/template.png",
+  "reference_notes": "template.png = 24 desktop scroll frames (1440x900) of the live preview stitched 3-up, read left to right, top to bottom (the template is mostly pinned scroll scenes, so a plain full-page shot shows nothing). template-hero.webp = live first screen. template-thumb.webp = Jiro catalogue thumbnail.",
+  "candidates_viewed": [
+    "jiro-reference/candidates/fencing-company-website-postline.webp",
+    "jiro-reference/candidates/driveway-paving-company-website-kerbwell.webp",
+    "jiro-reference/candidates/construction-company-agency-landing-page-konstuck.webp",
+    "jiro-reference/candidates/construction-companies-landing-page-brizon.webp",
+    "jiro-reference/candidates/landscaping-services-landing-page-greenscape.webp",
+    "jiro-reference/candidates/roofing-and-home-renovation-landing-page-ziroroof.webp"
+  ],
+  "supplementary": []
+}
