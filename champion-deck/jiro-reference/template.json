@@ -1,0 +1,19 @@
+{
+  "slug": "fencing-company-website-postline",
+  "name": "Fencing Company Website - Postline",
+  "preview_url": "https://jiro.build/preview/template/local-services/fencing-company-website-postline",
+  "page_url": "https://jiro.build/templates/local-services/fencing-company-website-postline",
+  "reference_image": "jiro-reference/template.webp",
+  "reference_images_extra": ["jiro-reference/template-live-desktop.webp", "jiro-reference/template-live-mobile.webp"],
+  "candidates_viewed": [
+    "fencing-company-website-postline",
+    "landscaping-services-landing-page-greenscape",
+    "roofing-and-home-renovation-landing-page-ziroroof",
+    "construction-companies-landing-page-brizon",
+    "driveway-paving-company-website-kerbwell",
+    "construction-company-agency-landing-page-konstuck",
+    "moving-and-relocation-expert-personal-website-moreno",
+    "electrician-website-ampwell"
+  ],
+  "supplementary": []
+}
