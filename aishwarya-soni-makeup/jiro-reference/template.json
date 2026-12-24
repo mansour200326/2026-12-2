@@ -1,0 +1,18 @@
+{
+  "slug": "ugc-creator-portfolio-landing-page-jake",
+  "name": "UGC Creator Portfolio Landing Page - Jake",
+  "preview_url": "https://jiro.build/preview/template/portfolio/ugc-creator-portfolio-landing-page-jake",
+  "reference_image": "jiro-reference/template.png",
+  "reference_images_extra": ["jiro-reference/template-thumbnail.webp", "jiro-reference/template-mobile.webp", "jiro-reference/template-full.webp"],
+  "candidates_viewed": [
+    "ugc-creator-portfolio-landing-page-jake",
+    "motion-artist-portfolio-landing-page-matteo",
+    "smm-portfolio-benjamen",
+    "life-coach-landing-page-kane",
+    "luxury-perfume-landing-page-eloria",
+    "brand-strategy-and-identity-landing-page-luma",
+    "brand-marketing-designer-landing-page-miles"
+  ],
+  "excluded_same_city": ["premium-beauty-salon-website-astrox", "photography-portfolio-landing-page-capture"],
+  "supplementary": []
+}
