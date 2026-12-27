@@ -1,0 +1,18 @@
+{
+  "slug": "japanese-yakitori-restaurant-website-hibana",
+  "name": "Japanese Yakitori Restaurant Website - Hibana",
+  "preview_url": "https://jiro.build/preview/template/food-drink/japanese-yakitori-restaurant-website-hibana",
+  "reference_image": "jiro-reference/template.png",
+  "reference_image_thumbnail": "jiro-reference/candidates/japanese-yakitori-restaurant-website-hibana.webp",
+  "reference_image_mobile": "jiro-reference/template-mobile.webp",
+  "reference_note": "template.png is a full-page capture of the live preview. Its scroll-revealed sections show blank because they animate in on scroll. Use the thumbnail for the hero and the live preview for the rest.",
+  "candidates_viewed": [
+    "catering-service-landing-page-tasty-feast",
+    "burger-landing-page-ferro",
+    "japanese-yakitori-restaurant-website-hibana",
+    "restaurant-landing-page-rumindo",
+    "bekary-shop-landing-page-daisy",
+    "artisan-gelato-shop-website-polka"
+  ],
+  "supplementary": []
+}
