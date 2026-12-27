@@ -1,0 +1,18 @@
+{
+  "slug": "electrician-website-ampwell",
+  "name": "Electrician Website - Ampwell",
+  "preview_url": "https://jiro.build/preview/template/local-services/electrician-website-ampwell",
+  "reference_image": "jiro-reference/template.png",
+  "candidates_viewed": [
+    "electrician-website-ampwell",
+    "solo-plumber-service-dunny",
+    "driveway-paving-company-website-kerbwell",
+    "plumber-agency-landing-page-poolish",
+    "roofing-and-home-renovation-landing-page-ziroroof",
+    "construction-companies-landing-page-brizon",
+    "moving-and-relocation-expert-personal-website-moreno",
+    "construction-company-agency-landing-page-konstuck"
+  ],
+  "supplementary": [],
+  "source_note": "Jiro MCP sign-in was refused on 2026-12-27; raw template files are the untouched Jiro payload cached on this box (identical md5 across earlier fetches) and candidate previews are the saved Jiro preview images from earlier builds."
+}
