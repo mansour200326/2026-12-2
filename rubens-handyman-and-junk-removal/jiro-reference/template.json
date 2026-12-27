@@ -1,0 +1,17 @@
+{
+  "slug": "moving-and-relocation-expert-personal-website-moreno",
+  "name": "Moving And Relocation Expert Personal Website - Moreno",
+  "preview_url": "https://jiro.build/preview/template/professional-services/moving-and-relocation-expert-personal-website-moreno",
+  "reference_image": "jiro-reference/template.jpg",
+  "reference_images_extra": ["jiro-reference/template-hero.webp", "jiro-reference/template-thumbnail.webp"],
+  "candidates_viewed": [
+    "jiro-reference/candidates/moving-and-relocation-expert-personal-website-moreno.webp",
+    "jiro-reference/candidates/roofing-and-home-renovation-landing-page-ziroroof.webp",
+    "jiro-reference/candidates/solo-plumber-service-dunny.webp",
+    "jiro-reference/candidates/construction-company-agency-landing-page-konstuck.webp",
+    "jiro-reference/candidates/construction-companies-landing-page-brizon.webp",
+    "jiro-reference/candidates/hvac-and-ac-repair-landing-page-airfix.webp"
+  ],
+  "supplementary": [],
+  "reference_note": "template.jpg = the untouched Moreno template rendered top to bottom at 1440x900 (same capture as earlier Moreno builds; template version unchanged). The Jiro MCP returned 401 (no auth) in this session, so the raw template files were copied from the existing backup (backups/jiro-raw/jack-of-all-trades-handyman-paris-tn/template/) and candidate thumbnails from earlier downloads of the same cdn.jiro.build images."
+}
