@@ -1,0 +1,17 @@
+{
+  "slug": "photography-portfolio-landing-page-capture",
+  "name": "Photography Portfolio Landing Page - Capture",
+  "preview_url": "https://jiro.build/preview/template/portfolio/photography-portfolio-landing-page-capture",
+  "reference_image": "jiro-reference/template.jpg",
+  "reference_thumbnail": "jiro-reference/template-thumbnail.webp",
+  "reference_note": "template.jpg = viewport frames (1440x900, stacked at 50%) of the unmodified template code rendered locally with Jiro's own CDN media before any change; the live preview full-page capture leaves lazy sections blank.",
+  "candidates_viewed": [
+    "photography-portfolio-landing-page-capture",
+    "open-air-portrait-photography-studio-website-ostra",
+    "wedding-film-studio-website-solenne",
+    "weeding-event-landing-page-markus",
+    "video-photography-agency-landing-page",
+    "motion-artist-portfolio-landing-page-matteo"
+  ],
+  "supplementary": []
+}
