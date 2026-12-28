@@ -1,0 +1,18 @@
+{
+  "slug": "pet-grooming-landing-page-pawlio",
+  "name": "Pet Grooming Landing Page - Pawlio",
+  "preview_url": "https://jiro.build/preview/template/local-services/pet-grooming-landing-page-pawlio",
+  "reference_image": "jiro-reference/template.png",
+  "reference_image_full": "jiro-reference/template-full.webp",
+  "reference_image_mobile": "jiro-reference/template-mobile.webp",
+  "candidates_viewed": [
+    "jiro-reference/candidates/pet-grooming-landing-page-pawlio.webp",
+    "jiro-reference/candidates/pet-daycare-landing-page-pawvie.webp",
+    "jiro-reference/candidates/premium-beauty-salon-website-astrox.webp",
+    "jiro-reference/candidates/house-cleaning-landing-page-claritas.webp",
+    "jiro-reference/candidates/solo-plumber-service-dunny.webp",
+    "jiro-reference/candidates/moving-and-relocation-expert-personal-website-moreno.webp"
+  ],
+  "supplementary": [],
+  "source_note": "Jiro MCP sign-in was refused on 2026-12-28; the full Pawlio template files were taken from the local raw cache (backups/jiro-raw/paradise-pet-grooming-albany-or/template/, fetched via mcp__jiro__get_component on 2026-12-25) and copied to backups/jiro-raw/absolute-pawfection/template/."
+}
